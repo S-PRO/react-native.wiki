@@ -1,1 +1,1 @@
-## React-native bugs
+# Bugs in react-native
